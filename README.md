@@ -10,18 +10,6 @@ Proyek **Data Mining** untuk klasifikasi dan analisis gempa bumi menggunakan **K
 
 ---
 
-## 👥 Anggota Kelompok 2
-
-| No  | Nama                      | NIM            |
-| :-- | :------------------------ | :------------- |
-| 1.  | **Adam Haritsa Thahara**  | A11.2024.15556 |
-| 2.  | **Angela Echa Naresti**   | A11.2024.15791 |
-| 3.  | **Farros Rifantiarno R.** | A11.2024.15694 |
-| 4.  | **Nadjwa Salsabila W.**   | A11.2024.15670 |
-| 5.  | **Mohammad Wisam W.**     | A11.2024.15739 |
-
----
-
 ## � Tujuan Proyek
 
 1. **Melakukan Clustering** gempa bumi menggunakan algoritma K-Means.
